@@ -1,0 +1,34 @@
+[
+  {
+    "context": "The Rythu Bandhu scheme was launched by the Government of Telangana on May 10, 2018. Under this program, eligible farmers receive financial support of ₹5,000 per acre per season.",
+    "question": "When was the Rythu Bandhu scheme launched?",
+    "answers": {
+      "text": "May 10, 2018",
+      "answer_start": 60
+    }
+  },
+  {
+    "context": "The Rythu Bandhu scheme was launched by the Government of Telangana on May 10, 2018. Under this program, eligible farmers receive financial support of ₹5,000 per acre per season.",
+    "question": "రైతు బంధు పథకం కింద ఎంత ఆర్థిక సహాయం అందుతుంది?",
+    "answers": {
+      "text": "₹5,000 per acre per season",
+      "answer_start": 139
+    }
+  },
+  {
+    "context": "The KCR Kit Scheme provides financial assistance to pregnant women. The main objective is to reduce infant mortality rate. A total of ₹12,000 is provided for a baby boy.",
+    "question": "How much assistance is provided for a baby boy under the KCR Kit Scheme?",
+    "answers": {
+      "text": "₹12,000",
+      "answer_start": 122
+    }
+  },
+  {
+    "context": "The KCR Kit Scheme provides financial assistance to pregnant women. The main objective is to reduce infant mortality rate. For a baby girl, the financial assistance is increased to ₹13,000.",
+    "question": "ఆడపిల్ల పుడితే ఎంత సహాయం అందిస్తారు?",
+    "answers": {
+      "text": "₹13,000",
+      "answer_start": 150
+    }
+  }
+]
